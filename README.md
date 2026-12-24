@@ -59,7 +59,7 @@
 
 ## 📬 Connect
 
-- 💼 **LinkedIn:** *Coming soon*
+- 💼 **LinkedIn:** [linkedin.com/in/hs7m](https://www.linkedin.com/in/hs7m/)
 - 🌐 **Portfolio / Website:** *Coming soon*
 - 📧 **Email:** *Coming soon*
 
