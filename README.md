@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/ziadeamr571-pixel">
+  <a href="https://github.com/hs7m">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Computer+Engineer+%E2%80%A2+4%2B+Years+of+Experience;Software+Engineering%3A+C%2B%2B+%7C+C%23+%7C+JavaScript+%7C+HTML;Full+Hardware+Engineering+%26+System+Architecture;SQL+Databases%2C+Servers+%26+Infrastructure" alt="Typing SVG" />
   </a>
 </div>
@@ -42,17 +42,17 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ziadeamr571-pixel/ziadeamr571-pixel/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ziadeamr571-pixel/ziadeamr571-pixel/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ziadeamr571-pixel/ziadeamr571-pixel/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hs7m/hs7m/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hs7m/hs7m/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/hs7m/hs7m/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ziadeamr571-pixel&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ziadeamr571-pixel&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hs7m&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hs7m&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0" height="165" alt="GitHub Streak" />
 </div>
 
 ---
